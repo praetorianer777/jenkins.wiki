@@ -1,6 +1,7 @@
 Welcome to the jenkins wiki!
 # setup
-some shell stuff
+some requirements etc
+
 [installation](installation)
 # usage
 other stuff
